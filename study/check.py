@@ -75,6 +75,17 @@ def main(root,out):
  periodic=json.loads((out/'periodic.json').read_text());assert len(periodic)==40
  for y,(s,period)in zip(periodic,product(x['periodic_rows'],x['periods_s'])):
   assert y=={'label':s['label'],'period_s':period,'feasible':R(s['execution_s'])<=R(period),'resident_mj':str(R(s['dynamic_mj'])+R(s['idle_mw'])*R(period)),'execution_mj':str(R(s['dynamic_mj'])+R(s['idle_mw'])*R(s['execution_s']))}
+ # Descriptive utility is reconstructed from records whose arithmetic was checked above.
+ utility=json.loads((out/'utility.json').read_text())
+ for hw in ['hyvox','bcres']:
+  group=[c for c,_ in loaded if c['hardware']==hw];u=utility['groups'][hw]
+  assert u['contexts']==len(group)
+  triples=[tuple(R(c['methods'][key]['nominal_mj'])for key in ['resident','certified','oracle'])for c in group]
+  expected={'certificate_better_than_resident':sum(b>a for b,a,o in triples),'certificate_ties_resident':sum(b==a for b,a,o in triples),'certificate_matches_oracle':sum(a==o for b,a,o in triples),'certificate_trails_oracle':sum(a>o for b,a,o in triples),'resident_sum_mj':str(sum(v[0]for v in triples)),'certificate_sum_mj':str(sum(v[1]for v in triples)),'oracle_sum_mj':str(sum(v[2]for v in triples)),'nominal_oracle_infeasible_corner_contexts':sum(any(v is None for v in c['methods']['oracle']['corner_totals_mj'])for c in group),'certified_off_intervals':sum(c['methods']['certified']['wake_count']for c in group),'nominal_oracle_off_intervals':sum(c['methods']['oracle']['wake_count']for c in group)}
+  for key,value in expected.items():assert u[key]==value,(hw,key)
+  for method in ['timeout1','break_even']:
+   differences=[R(c['methods'][method]['nominal_mj'])-R(c['methods']['certified']['nominal_mj'])for c in group]
+   assert u[method+'_vs_certificate']=={'lower':sum(v<0 for v in differences),'equal':sum(v==0 for v in differences),'higher':sum(v>0 for v in differences)}
  # Additional saved-case checks: positions chosen after scoring, without changing inputs or endpoints.
  exhaustive=[]
  for n in [0,1,11,23,287,575,863,1151]:
