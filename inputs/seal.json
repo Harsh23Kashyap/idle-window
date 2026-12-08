@@ -1,0 +1,8 @@
+{
+  "stage": "before implementation and evaluation",
+  "files": {
+    "PROTOCOL.md": "806b29829294113e3a7338dcf9d541b291ca1365d2f6cab155ce025ef9093572",
+    "READING_NOTES.md": "340335fac008f22c67dd60aa65a071212739fcaca171c51f197c3dc6dba2d3bc",
+    "inputs/cohort.json": "c7f944c044eefbf203c1488408b646a8f1a8f35165c3e391584afe93da4482bf"
+  }
+}
