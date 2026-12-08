@@ -1,0 +1,56 @@
+{
+  "widths": [
+    1200,
+    390
+  ],
+  "all_five_policy_views": true,
+  "phone_filter_count": 192,
+  "empty_recovery": true,
+  "finite_playback": 8,
+  "range_keyboard_focus_outline_px": 3,
+  "desktop_axe": {
+    "violations": 0,
+    "incomplete_contrast_nodes": 16
+  },
+  "phone_axe": {
+    "violations": 0,
+    "incomplete_contrast_nodes": 30
+  },
+  "native_exports": [
+    {
+      "case": 1,
+      "method": "certified",
+      "interval": 1,
+      "json_all_case_fields_equal": true,
+      "csv_rows": 8,
+      "csv_columns": 9,
+      "all_csv_fields_equal": true
+    },
+    {
+      "case": 39,
+      "method": "oracle",
+      "interval": 8,
+      "json_all_case_fields_equal": true,
+      "csv_rows": 8,
+      "csv_columns": 9,
+      "all_csv_fields_equal": true
+    }
+  ],
+  "error_recovery": [
+    "case HTTP 503",
+    "case byte integrity failure",
+    "index HTTP 503",
+    "invalid case query"
+  ],
+  "first_psi_http_status": {
+    "mobile": 429,
+    "desktop": 429
+  },
+  "manual_gaps": [
+    "spoken screen reader",
+    "200 percent text zoom",
+    "OS reduced motion preference",
+    "exhaustive keyboard traversal",
+    "real workload and physical device"
+  ]
+}

@@ -1,7 +1,7 @@
 from pathlib import Path
 import hashlib,json,re
 p=Path(__file__).resolve().parents[1]
-allowed=['.gitignore','.github','inputs','study','tools','results','site','evidence','README.md','READING_NOTES.md','PROTOCOL.md','FINDINGS.md','LICENSE']
+allowed=['.gitignore','.github','inputs','study','tools','results','site','evidence','README.md','READING_NOTES.md','PROTOCOL.md','FINDINGS.md','QUALITY.md','SOURCE_LEDGER.md','LICENSE']
 files=[]
 for name in allowed:
  f=p/name

@@ -4,6 +4,10 @@ A saved-schedule comparison tool for conditional power management between buffer
 
 The conservative rule certifies sleep on 2,398 / 9,216 authored intervals, with no energy or timing violation among 38,368 parameter-corner checks. It trails the equally informed midpoint oracle in 236 / 1,152 contexts. See FINDINGS.md for controls, limits and negative cases.
 
+Live application: https://harsh23kashyap.github.io/idle-window/
+
+See QUALITY.md for observed browser checks and manual gaps; SOURCE_LEDGER.md for exact source coverage.
+
 ## Reproduce
 
 Python 3.14, standard library only. Node is needed only for the JavaScript syntax check. No dataset, model download, GPU, API key or external runtime dependency.

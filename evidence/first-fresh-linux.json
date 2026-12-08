@@ -1,0 +1,12 @@
+{
+  "head": "6d25275f3f61d48faf324965f9fc210a48c7f2ec",
+  "run_id": 48119062993,
+  "runs": 2,
+  "scientific_files_per_run": 1156,
+  "all_original_and_fresh_bytes_equal": true,
+  "independent_checks_passed": true,
+  "environments": [
+    "3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0]",
+    "3.14.10 (main, Oct 26 2026, 14:17:03) [GCC 15.2.0]"
+  ]
+}
