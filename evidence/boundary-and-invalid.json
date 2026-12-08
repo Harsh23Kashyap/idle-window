@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "invalid_rejected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "analytic": [
+    {
+      "label": "saving",
+      "expected_certificate_action": "cold",
+      "oracle_energy_8_gaps_mj": "8",
+      "schedules_examined": 256
+    },
+    {
+      "label": "equal",
+      "expected_certificate_action": "warm",
+      "oracle_energy_8_gaps_mj": "8",
+      "schedules_examined": 256
+    },
+    {
+      "label": "loss",
+      "expected_certificate_action": "warm",
+      "oracle_energy_8_gaps_mj": "4",
+      "schedules_examined": 256
+    },
+    {
+      "label": "wake too long",
+      "expected_certificate_action": "warm",
+      "oracle_energy_8_gaps_mj": "80",
+      "schedules_examined": 256
+    },
+    {
+      "label": "wake exactly fits",
+      "expected_certificate_action": "cold",
+      "oracle_energy_8_gaps_mj": "4/5",
+      "schedules_examined": 256
+    },
+    {
+      "label": "leak dominates",
+      "expected_certificate_action": "warm",
+      "oracle_energy_8_gaps_mj": "8",
+      "schedules_examined": 256
+    },
+    {
+      "label": "zero wake cost",
+      "expected_certificate_action": "cold",
+      "oracle_energy_8_gaps_mj": "0",
+      "schedules_examined": 256
+    },
+    {
+      "label": "zero sleep time",
+      "expected_certificate_action": "cold",
+      "oracle_energy_8_gaps_mj": "8/5",
+      "schedules_examined": 256
+    }
+  ],
+  "scope": "development verification fixtures; not extra evaluation contexts"
+}

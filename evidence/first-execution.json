@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "contexts": 1152,
+    "intervals": 9216,
+    "certified_off": 2398,
+    "false_certificate_corner_checks": 0,
+    "certified_corner_checks": 38368,
+    "hardware": {
+      "hyvox": {
+        "contexts": 576,
+        "intervals": 4608,
+        "certified_off": 2038,
+        "false_certificate_corner_checks": 0,
+        "certified_corner_checks": 32608
+      },
+      "bcres": {
+        "contexts": 576,
+        "intervals": 4608,
+        "certified_off": 360,
+        "false_certificate_corner_checks": 0,
+        "certified_corner_checks": 5760
+      }
+    }
+  },
+  "elapsed_seconds": 1.8845166660030372,
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O"
+}

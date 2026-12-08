@@ -1,0 +1,57 @@
+{
+  "groups": {
+    "hyvox": {
+      "contexts": 576,
+      "certificate_better_than_resident": 447,
+      "certificate_ties_resident": 129,
+      "certificate_matches_oracle": 415,
+      "certificate_trails_oracle": 161,
+      "resident_sum_mj": "810474/5",
+      "certificate_sum_mj": "688742321/20000",
+      "oracle_sum_mj": "167034229/5000",
+      "timeout1_vs_certificate": {
+        "lower": 2,
+        "equal": 65,
+        "higher": 509
+      },
+      "break_even_vs_certificate": {
+        "lower": 0,
+        "equal": 118,
+        "higher": 458
+      },
+      "nominal_oracle_infeasible_corner_contexts": 50,
+      "certified_off_intervals": 2038,
+      "nominal_oracle_off_intervals": 2329
+    },
+    "bcres": {
+      "contexts": 576,
+      "certificate_better_than_resident": 144,
+      "certificate_ties_resident": 432,
+      "certificate_matches_oracle": 501,
+      "certificate_trails_oracle": 75,
+      "resident_sum_mj": "17619/5",
+      "certificate_sum_mj": "1323651/500",
+      "oracle_sum_mj": "1637056/625",
+      "timeout1_vs_certificate": {
+        "lower": 10,
+        "equal": 168,
+        "higher": 398
+      },
+      "break_even_vs_certificate": {
+        "lower": 0,
+        "equal": 408,
+        "higher": 168
+      },
+      "nominal_oracle_infeasible_corner_contexts": 0,
+      "certified_off_intervals": 360,
+      "nominal_oracle_off_intervals": 528
+    }
+  },
+  "witnesses": {
+    "certified_saving": 1,
+    "missed_benefit": 28,
+    "oracle_timing_risk": 39,
+    "timeout_loss": 43
+  },
+  "note": "Sums describe this finite authored cohort; no random-workload estimate. Online controls permit 0.5 seconds extra delay, offline controls require no added delay. The offline oracle is a lower bound only for the no-added-delay warm/cold feasible choices."
+}

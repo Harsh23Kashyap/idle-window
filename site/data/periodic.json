@@ -1,0 +1,282 @@
+[
+  {
+    "label": "Small-footprint SV",
+    "period_s": "3",
+    "feasible": true,
+    "resident_mj": "1439/50",
+    "execution_mj": "5747491/200000"
+  },
+  {
+    "label": "Small-footprint SV",
+    "period_s": "6",
+    "feasible": true,
+    "resident_mj": "2893/100",
+    "execution_mj": "5747491/200000"
+  },
+  {
+    "label": "Small-footprint SV",
+    "period_s": "9",
+    "feasible": true,
+    "resident_mj": "727/25",
+    "execution_mj": "5747491/200000"
+  },
+  {
+    "label": "Small-footprint SV",
+    "period_s": "10",
+    "feasible": true,
+    "resident_mj": "2913/100",
+    "execution_mj": "5747491/200000"
+  },
+  {
+    "label": "Small-footprint SV",
+    "period_s": "12",
+    "feasible": true,
+    "resident_mj": "2923/100",
+    "execution_mj": "5747491/200000"
+  },
+  {
+    "label": "Small-footprint SV",
+    "period_s": "20",
+    "feasible": true,
+    "resident_mj": "2963/100",
+    "execution_mj": "5747491/200000"
+  },
+  {
+    "label": "Small-footprint SV",
+    "period_s": "30",
+    "feasible": true,
+    "resident_mj": "3013/100",
+    "execution_mj": "5747491/200000"
+  },
+  {
+    "label": "Small-footprint SV",
+    "period_s": "60",
+    "feasible": true,
+    "resident_mj": "3163/100",
+    "execution_mj": "5747491/200000"
+  },
+  {
+    "label": "DS-CNN-S",
+    "period_s": "3",
+    "feasible": true,
+    "resident_mj": "2721/100",
+    "execution_mj": "13580557/500000"
+  },
+  {
+    "label": "DS-CNN-S",
+    "period_s": "6",
+    "feasible": true,
+    "resident_mj": "684/25",
+    "execution_mj": "13580557/500000"
+  },
+  {
+    "label": "DS-CNN-S",
+    "period_s": "9",
+    "feasible": true,
+    "resident_mj": "2751/100",
+    "execution_mj": "13580557/500000"
+  },
+  {
+    "label": "DS-CNN-S",
+    "period_s": "10",
+    "feasible": true,
+    "resident_mj": "689/25",
+    "execution_mj": "13580557/500000"
+  },
+  {
+    "label": "DS-CNN-S",
+    "period_s": "12",
+    "feasible": true,
+    "resident_mj": "1383/50",
+    "execution_mj": "13580557/500000"
+  },
+  {
+    "label": "DS-CNN-S",
+    "period_s": "20",
+    "feasible": true,
+    "resident_mj": "1403/50",
+    "execution_mj": "13580557/500000"
+  },
+  {
+    "label": "DS-CNN-S",
+    "period_s": "30",
+    "feasible": true,
+    "resident_mj": "714/25",
+    "execution_mj": "13580557/500000"
+  },
+  {
+    "label": "DS-CNN-S",
+    "period_s": "60",
+    "feasible": true,
+    "resident_mj": "1503/50",
+    "execution_mj": "13580557/500000"
+  },
+  {
+    "label": "BC-ResNet-1",
+    "period_s": "3",
+    "feasible": true,
+    "resident_mj": "554/25",
+    "execution_mj": "44185971/2000000"
+  },
+  {
+    "label": "BC-ResNet-1",
+    "period_s": "6",
+    "feasible": true,
+    "resident_mj": "2231/100",
+    "execution_mj": "44185971/2000000"
+  },
+  {
+    "label": "BC-ResNet-1",
+    "period_s": "9",
+    "feasible": true,
+    "resident_mj": "1123/50",
+    "execution_mj": "44185971/2000000"
+  },
+  {
+    "label": "BC-ResNet-1",
+    "period_s": "10",
+    "feasible": true,
+    "resident_mj": "2251/100",
+    "execution_mj": "44185971/2000000"
+  },
+  {
+    "label": "BC-ResNet-1",
+    "period_s": "12",
+    "feasible": true,
+    "resident_mj": "2261/100",
+    "execution_mj": "44185971/2000000"
+  },
+  {
+    "label": "BC-ResNet-1",
+    "period_s": "20",
+    "feasible": true,
+    "resident_mj": "2301/100",
+    "execution_mj": "44185971/2000000"
+  },
+  {
+    "label": "BC-ResNet-1",
+    "period_s": "30",
+    "feasible": true,
+    "resident_mj": "2351/100",
+    "execution_mj": "44185971/2000000"
+  },
+  {
+    "label": "BC-ResNet-1",
+    "period_s": "60",
+    "feasible": true,
+    "resident_mj": "2501/100",
+    "execution_mj": "44185971/2000000"
+  },
+  {
+    "label": "MLP-d128",
+    "period_s": "3",
+    "feasible": false,
+    "resident_mj": "4347/100",
+    "execution_mj": "4349067/100000"
+  },
+  {
+    "label": "MLP-d128",
+    "period_s": "6",
+    "feasible": true,
+    "resident_mj": "2181/50",
+    "execution_mj": "4349067/100000"
+  },
+  {
+    "label": "MLP-d128",
+    "period_s": "9",
+    "feasible": true,
+    "resident_mj": "4377/100",
+    "execution_mj": "4349067/100000"
+  },
+  {
+    "label": "MLP-d128",
+    "period_s": "10",
+    "feasible": true,
+    "resident_mj": "2191/50",
+    "execution_mj": "4349067/100000"
+  },
+  {
+    "label": "MLP-d128",
+    "period_s": "12",
+    "feasible": true,
+    "resident_mj": "1098/25",
+    "execution_mj": "4349067/100000"
+  },
+  {
+    "label": "MLP-d128",
+    "period_s": "20",
+    "feasible": true,
+    "resident_mj": "1108/25",
+    "execution_mj": "4349067/100000"
+  },
+  {
+    "label": "MLP-d128",
+    "period_s": "30",
+    "feasible": true,
+    "resident_mj": "2241/50",
+    "execution_mj": "4349067/100000"
+  },
+  {
+    "label": "MLP-d128",
+    "period_s": "60",
+    "feasible": true,
+    "resident_mj": "1158/25",
+    "execution_mj": "4349067/100000"
+  },
+  {
+    "label": "HyVox",
+    "period_s": "3",
+    "feasible": true,
+    "resident_mj": "853/100",
+    "execution_mj": "384237/100000"
+  },
+  {
+    "label": "HyVox",
+    "period_s": "6",
+    "feasible": true,
+    "resident_mj": "1543/100",
+    "execution_mj": "384237/100000"
+  },
+  {
+    "label": "HyVox",
+    "period_s": "9",
+    "feasible": true,
+    "resident_mj": "2233/100",
+    "execution_mj": "384237/100000"
+  },
+  {
+    "label": "HyVox",
+    "period_s": "10",
+    "feasible": true,
+    "resident_mj": "2463/100",
+    "execution_mj": "384237/100000"
+  },
+  {
+    "label": "HyVox",
+    "period_s": "12",
+    "feasible": true,
+    "resident_mj": "2923/100",
+    "execution_mj": "384237/100000"
+  },
+  {
+    "label": "HyVox",
+    "period_s": "20",
+    "feasible": true,
+    "resident_mj": "4763/100",
+    "execution_mj": "384237/100000"
+  },
+  {
+    "label": "HyVox",
+    "period_s": "30",
+    "feasible": true,
+    "resident_mj": "7063/100",
+    "execution_mj": "384237/100000"
+  },
+  {
+    "label": "HyVox",
+    "period_s": "60",
+    "feasible": true,
+    "resident_mj": "13963/100",
+    "execution_mj": "384237/100000"
+  }
+]

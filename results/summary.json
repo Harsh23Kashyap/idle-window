@@ -1,0 +1,23 @@
+{
+  "contexts": 1152,
+  "intervals": 9216,
+  "certified_off": 2398,
+  "false_certificate_corner_checks": 0,
+  "certified_corner_checks": 38368,
+  "hardware": {
+    "hyvox": {
+      "contexts": 576,
+      "intervals": 4608,
+      "certified_off": 2038,
+      "false_certificate_corner_checks": 0,
+      "certified_corner_checks": 32608
+    },
+    "bcres": {
+      "contexts": 576,
+      "intervals": 4608,
+      "certified_off": 360,
+      "false_certificate_corner_checks": 0,
+      "certified_corner_checks": 5760
+    }
+  }
+}

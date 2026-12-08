@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "contexts": 1152,
+  "method_interval_records": 46080,
+  "corner_method_interval_checks": 737280,
+  "totals": {
+    "contexts": 1152,
+    "intervals": 9216,
+    "certified_off": 2398,
+    "false_certificate_corner_checks": 0,
+    "certified_corner_checks": 38368,
+    "hardware": {
+      "hyvox": {
+        "contexts": 576,
+        "intervals": 4608,
+        "certified_off": 2038,
+        "false_certificate_corner_checks": 0,
+        "certified_corner_checks": 32608
+      },
+      "bcres": {
+        "contexts": 576,
+        "intervals": 4608,
+        "certified_off": 360,
+        "false_certificate_corner_checks": 0,
+        "certified_corner_checks": 5760
+      }
+    }
+  },
+  "oracle_exhaustive": [
+    {
+      "case": 1,
+      "schedules_examined": 256,
+      "feasible": 256
+    },
+    {
+      "case": 2,
+      "schedules_examined": 256,
+      "feasible": 1
+    },
+    {
+      "case": 12,
+      "schedules_examined": 256,
+      "feasible": 1
+    },
+    {
+      "case": 24,
+      "schedules_examined": 256,
+      "feasible": 1
+    },
+    {
+      "case": 288,
+      "schedules_examined": 256,
+      "feasible": 8
+    },
+    {
+      "case": 576,
+      "schedules_examined": 256,
+      "feasible": 16
+    },
+    {
+      "case": 864,
+      "schedules_examined": 256,
+      "feasible": 8
+    },
+    {
+      "case": 1152,
+      "schedules_examined": 256,
+      "feasible": 16
+    }
+  ],
+  "mutants_rejected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "scope": "exact conditional energy accounting; no hardware, natural workload, recognition or physical uncertainty validation"
+}

@@ -1,0 +1,60 @@
+name: Reproduce and publish Idle Window
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Two fresh executions and independent arithmetic
+        run: |
+          mkdir -p analysis
+          python study/run.py --out analysis/linux1 > analysis/linux1-run.json
+          python study/summarize.py --out analysis/linux1 > analysis/linux1-utility.json
+          python study/check.py --out analysis/linux1 > analysis/linux1-independent.json
+          python study/run.py --out analysis/linux2 > analysis/linux2-run.json
+          python study/summarize.py --out analysis/linux2 > analysis/linux2-utility.json
+          python study/check.py --out analysis/linux2 > analysis/linux2-independent.json
+          python study/preflight.py > analysis/preflight.json
+          python study/compare.py results analysis/linux1 > analysis/original-linux1.json
+          python study/compare.py analysis/linux1 analysis/linux2 > analysis/linux1-linux2.json
+          python tools/verify.py > analysis/release-check.json
+      - name: Retain first available execution evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fresh-linux-${{ github.run_attempt }}
+          path: |
+            analysis/linux1
+            analysis/linux2
+            analysis/*-run.json
+            analysis/*-utility.json
+            analysis/*-independent.json
+            analysis/preflight.json
+            analysis/original-linux1.json
+            analysis/linux1-linux2.json
+            analysis/release-check.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages-${{ github.run_attempt }}
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
