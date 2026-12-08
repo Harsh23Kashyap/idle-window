@@ -5875,8 +5875,8 @@
     },
     {
       "path": "site/app.js",
-      "bytes": 13045,
-      "sha256": "9c5a57efd18b79fc23bb11c8237cefa6516a9950d985b867f32b66a8649e235f"
+      "bytes": 13044,
+      "sha256": "c5786649ee4bd3bf15fc5841b9e2af3befa7837fff37205424cb236af6f68138"
     },
     {
       "path": "site/certified-intervals.svg",
